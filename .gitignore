@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+__pycache__/
+jour2_parcours/donnees/sortie_j2/
+spark-warehouse/

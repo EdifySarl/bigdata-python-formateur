@@ -1,0 +1,9 @@
+{
+  "modele": "logistique",
+  "seuil": 0.35,
+  "variables": [
+    "revenu",
+    "endettement",
+    "impayes"
+  ]
+}

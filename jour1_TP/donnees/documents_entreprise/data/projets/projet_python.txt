@@ -1,0 +1,1 @@
+Projet de migration des analyses Excel vers Python avec Pandas et Jupyter. Démarrage prévu en janvier.

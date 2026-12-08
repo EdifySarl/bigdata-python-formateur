@@ -1,0 +1,1 @@
+Le modèle de scoring version 1 utilise une régression logistique. Variables : revenu, endettement, impayés.

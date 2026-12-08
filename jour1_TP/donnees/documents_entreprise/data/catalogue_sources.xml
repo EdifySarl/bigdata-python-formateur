@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sources>
+  <source type="csv">portefeuille_credits</source>
+  <source type="api">cours_bourse</source>
+  <source type="xml">alertes_risques</source>
+</sources>
